@@ -20,7 +20,7 @@ jobs:
       - name: Download VPS backup (if any)
         uses: actions/download-artifact@v4
         with:
-          name: vps-backup
+          name: backupvps
           path: ./backup
         continue-on-error: true
 
